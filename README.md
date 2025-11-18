@@ -1,3 +1,3 @@
 # sabores_do_campo
 
-A new Flutter project.
+Projeto Sabores do Campo v1.0
